@@ -1,0 +1,60 @@
+[20:37:29.480] [KKChat_runtime_probe] PASS local authoritative echo exactly once
+[20:37:29.480] [KKChat_runtime_probe] PASS empty host input rejected
+[20:37:29.797] [KKChat_runtime_probe] PASS queued Enter opens native focused TMP input
+[20:37:29.950] [KKChat_runtime_probe] PASS typing movement and jump keys produces no gameplay input
+[20:37:30.079] [KKChat_runtime_probe] Caret draft length=0 bottom=7.5 top=25.5 box center=16.5
+[20:37:30.079] [KKChat_runtime_probe] PASS empty caret centered in input
+[20:37:30.186] [KKChat_runtime_probe] Caret draft length=28 bottom=7.5 top=25.5 box center=16.5
+[20:37:30.186] [KKChat_runtime_probe] PASS typed caret centered in input
+[20:37:30.494] [KKChat_runtime_probe] PASS submit closes input and appends one message
+[20:37:30.494] [KKChat_runtime_probe] PASS previous controls restored
+[20:37:31.183] [KKChat_runtime_probe] PASS Escape cancels exclusive of pause
+[20:37:32.088] [KKChat_runtime_probe] Inventory discard=True normal=109.5 raised=196.5 nativeState=Phone
+[20:37:32.088] [KKChat_runtime_probe] PASS visible native discard raises received messages
+[20:37:32.790] [KKChat_runtime_probe] PASS closing inventory restores HUD anchor
+[20:37:33.092] [KKChat_runtime_probe] PASS HUD scaler change preserves chat width fraction and right margin
+[20:37:33.902] [KKChat_runtime_probe] PASS native text entry retains Enter
+[20:37:35.210] [KKChat_runtime_probe] PASS native hint retains Enter
+[20:37:35.717] [KKChat_runtime_probe] PASS incoming call notification retains Enter
+[20:37:36.326] [KKChat_runtime_probe] PASS pause modal retains keyboard
+[20:37:37.064] [KKChat_runtime_probe] PASS two supplier changes produce one order and one repayment
+[20:37:37.066] [KKChat_runtime_probe] PASS TMP renders gray system prefix, green amount and orange supplier name
+[20:37:37.066] [KKChat_runtime_probe] Native group net worth=1908.5
+[20:37:37.267] [KKChat_runtime_probe] PASS internal transaction omitted
+[20:37:37.468] [KKChat_runtime_probe] PASS delivery ledger commit announces once
+[20:37:37.669] [KKChat_runtime_probe] PASS purchase ledger commit announces once
+[20:37:37.870] [KKChat_runtime_probe] PASS routine purchase omitted
+[20:37:38.397] [KKChat_runtime_probe] PASS server handover produces one paid receipt announcement
+[20:37:38.699] [KKChat_runtime_probe] PASS small server handover omitted
+[20:37:39.162] [KKChat_runtime_probe] PASS unaffordable cart produces no announcement
+[20:37:39.477] [KKChat_runtime_probe] PASS actual funded cash checkout announces once
+[20:37:45.877] [KKChat_runtime_probe] PASS all messages expired and panel hidden
+[20:37:46.180] [KKChat_runtime_probe] PASS full FIFO history uses a viewport-sized row pool
+[20:37:46.488] [KKChat_runtime_probe] PASS retained history exposes scrollbar
+[20:37:46.789] [KKChat_runtime_probe] PASS native mouse wheel scrolls retained history
+[20:37:47.090] [KKChat_runtime_probe] PASS incoming live event preserves the reading position during eviction
+[20:37:47.783] [KKChat_runtime_probe] PASS blank Enter closes chat without publishing
+[20:37:48.099] [KKChat_runtime_probe] PASS rate limit retains draft and displays private cooldown
+[20:37:53.299] [KKChat_runtime_probe] PASS cooldown clears while typing
+[20:37:53.504] [KKChat_runtime_probe] PASS draft sends once after cooldown
+[20:37:53.762] [KKChat_runtime_probe] On-foot residual motion distance=0.510 m
+[20:37:53.762] [KKChat_runtime_probe] PASS on-foot residual motion continues while typing
+[20:37:55.515] [KKChat_runtime_probe] PASS native skateboard mounted in disposable save
+[20:37:55.674] [KKChat_runtime_probe] Riding chat active=True mounted=True forward speed=4.92 state=KKChat
+[20:37:55.674] [KKChat_runtime_probe] PASS opening chat preserves mounted forward motion
+[20:37:55.675] [KKChat_runtime_probe] PASS typing brake, steer and jump keys leaves board input neutral
+[20:37:56.058] [KKChat_runtime_probe] PASS closing chat returns to riding the same board
+[20:38:00.060] [KKChat_runtime_probe] PASS exiting the world clears session history
+[20:38:07.816] [KKChat_runtime_probe] PASS different save starts a new session without prior chat
+[20:38:07.816] [KKChat_runtime_probe] PASS reloaded world contains one chat panel and one authoritative echo
+[20:38:07.816] [KKChat_runtime_probe] Runtime suite complete: 43 passed, 0 failed.
+
+Earlier graphical resolution sweep (1.0.0)
+[15:02:59.404] [KKChat_runtime_probe] Layout 1280x720 canvas=(1920.00, 1080.00) panel=(480.00, 200.00) offset=(-12.00, 109.50) active=True
+[15:03:04.405] [KKChat_runtime_probe] Layout 1920x1080 canvas=(1920.00, 1080.00) panel=(480.00, 200.00) offset=(-12.00, 109.50) active=True
+[15:03:09.406] [KKChat_runtime_probe] Layout 2560x1440 canvas=(1920.00, 1080.00) panel=(480.00, 200.00) offset=(-12.00, 109.50) active=True
+[15:03:14.410] [KKChat_runtime_probe] Layout 3840x2160 canvas=(1920.00, 1080.00) panel=(480.00, 200.00) offset=(-12.00, 109.50) active=True
+[15:03:19.412] [KKChat_runtime_probe] Layout 3440x1440 canvas=(1920.00, 803.72) panel=(480.00, 200.00) offset=(-12.00, 109.50) active=True
+[15:03:19.447] [KKChat_runtime_probe] Supplier native debt 0 / 275 / 0.
+[15:03:24.416] [KKChat_runtime_probe] Retained #7: An order worth $450 was placed with Albert Hoover.
+[15:03:24.417] [KKChat_runtime_probe] Retained #8: $275 was paid to Albert Hoover. Remaining debt is $0.
